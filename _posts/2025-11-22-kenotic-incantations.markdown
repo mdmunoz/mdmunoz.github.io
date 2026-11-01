@@ -30,7 +30,7 @@ In memory of Thomas Altizer.
   
 ## Adjuration
 
-Cᴀʟʟɪᴏᴘᴇ & Tᴇʀᴘsɪᴄʜᴏʀᴇ!  
+Cᴀʟʟɪᴏᴘᴇ, Tᴇʀᴘsɪᴄʜᴏʀᴇ!  
 Eᴜᴛᴇʀᴘᴇ, Pᴏʟʏʜʏᴍɴɪᴀ!  
 Eʀᴀᴛᴏ, Cʟɪᴏ, Tʜᴀʟɪᴀ!  
 Mᴇʟᴘᴏᴍᴇɴᴇ, Uʀᴀɴɪᴀ!  

@@ -56,6 +56,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), hereâ
 - Ridley Scott, *Blade Runner*
 - Robert Eggers, *The Lighthouse*
 - Robert Schwentke, *Seneca â€“ On the Creation of Earthquakes*
+- Robin Hardy, *The Wicker Man*
 - Satoshi Kon, *Perfect Blue*
 - Shinya Tsukamoto, *Tetsuo: The Iron Man*
 - Shozin Fukui, *964 Pinocchio*
@@ -73,6 +74,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), hereâ
 
 - *Chants of Sennaar*
 - *Disco Elysium*
+- *The Excavation of Hobâ€™s Barrow*
 - *I Have No Mouth, and I Must Scream*
 - *Majoraâ€™s Mask*
 - *Phoenix Springs*
