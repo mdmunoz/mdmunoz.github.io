@@ -36,6 +36,7 @@ Then you suffer*
 - Ben Arzate, *Elaine*
 - Blaise Cendrars, *Moravagine*
 - Bradley Sands, *Liquid Status*
+- Bruno Schulz, *The Street of Crocodiles*
 - Brian Catling, *Earwig*
 - Brian Evanson, *The Open Curtain*
 - Cameron Pierce, *Ass Goblins of Auschwitz*
