@@ -10,6 +10,7 @@
 		<outline text="100 Rogues" type="rss" xmlUrl="https://www.100-rogues.com/dev-blog?format=rss" htmlUrl="https://www.100-rogues.com/dev-blog/" title="100 Rogues"/>
 		<outline text="&amp;thropocene" type="rss" xmlUrl="https://garybarwin.substack.com/feed" htmlUrl="https://garybarwin.substack.com/" title="&amp;thropocene"/>
 		<outline text="@Play Collected" type="rss" xmlUrl="https://rodneylives.blogspot.com/feeds/posts/default" htmlUrl="https://rodneylives.blogspot.com/" title="@Play Collected"/>
+		<outline text="ABOBOBO" type="rss" xmlUrl="https://abobobo.tumblr.com/rss" htmlUrl="https://abobobo.tumblr.com/" title="ABOBOBO"/>
 		<outline text="Abstract Comics" type="rss" xmlUrl="https://abstractcomics.blogspot.com/feeds/posts/default" htmlUrl="https://abstractcomics.blogspot.com/" title="Abstract Comics"/>
 		<outline text="Adium" type="rss" xmlUrl="https://blog.adium.im/feed/" htmlUrl="https://blog.adium.im/" title="Adium"/>
 		<outline text="Aegir.org" type="rss" xmlUrl="https://aegir.org/words/feed" htmlUrl="https://aegir.org/" title="Aegir.org"/>
@@ -34,6 +35,7 @@
 		<outline text="BASTIONLAND" type="rss" xmlUrl="https://www.bastionland.com/feeds/posts/default" htmlUrl="https://www.bastionland.com/" title="BASTIONLAND"/>
 		<outline text="BazQux Reader" type="rss" xmlUrl="https://blog.bazqux.com/feed" htmlUrl="https://blog.bazqux.com/" title="BazQux Reader"/>
 		<outline text="Be a Cactus" type="rss" xmlUrl="https://victoriawaddle.substack.com/feed" htmlUrl="https://victoriawaddle.substack.com/" title="Be a Cactus"/>
+		<outline text="benricemccarthy" type="rss" xmlUrl="https://benricemccarthy.ghost.io/rss/" htmlUrl="https://benricemccarthy.ghost.io/" title="benricemccarthy"/>
 		<outline text="Betalogue" type="rss" xmlUrl="https://www.betalogue.com/feed/" htmlUrl="https://www.betalogue.com/" title="Betalogue"/>
 		<outline text="Better Legends" type="rss" xmlUrl="https://feeds.feedburner.com/betterlegends/JV2d4WJtUfm" htmlUrl="https://betterlegends.com/blog/" title="Better Legends"/>
 		<outline text="Bitsplitting.org" type="rss" xmlUrl="https://bitsplitting.org/feed/" htmlUrl="https://bitsplitting.org/" title="Bitsplitting.org"/>
@@ -86,9 +88,11 @@
 		<outline text="dead      pan" type="rss" xmlUrl="https://michaelcisco.blogspot.com/feeds/posts/default" htmlUrl="https://michaelcisco.blogspot.com/" title="dead      pan"/>
 		<outline text="DEADITE PRESS" type="rss" xmlUrl="https://deaditepress.com/feed/" htmlUrl="https://deaditepress.com/" title="DEADITE PRESS"/>
 		<outline text="DELIA" type="rss" xmlUrl="https://delia.thecomicseries.com/rss/" htmlUrl="https://delia.thecomicseries.com/" title="DELIA"/>
+		<outline text="Delvers" type="rss" xmlUrl="https://delvers.thecomicseries.com/rss/" htmlUrl="https://delvers.thecomicseries.com/" title="Delvers"/>
 		<outline text="DEONTOLOGISTICS" type="rss" xmlUrl="https://deontologistics.co/feed/" htmlUrl="https://deontologistics.co/" title="DEONTOLOGISTICS"/>
 		<outline text="Deontologistics" type="rss" xmlUrl="https://deontologistics.substack.com/feed" htmlUrl="https://deontologistics.substack.com/" title="Deontologistics"/>
 		<outline text="derek beaulieu’s blog" type="rss" xmlUrl="https://derekbeaulieu.ca/feed/" htmlUrl="https://derekbeaulieu.ca/" title="derek beaulieu’s blog"/>
+		<outline text="Derek Yu" type="rss" xmlUrl="https://bsky.app/profile/did:plc:goq35bd63souyi7zert3yzw7/rss" htmlUrl="https://bsky.app/profile/mossmouth.bsky.social" title="Derek Yu"/>
 		<outline text="design reboot" type="rss" xmlUrl="https://designreboot.blogspot.com/feeds/posts/default" htmlUrl="https://designreboot.blogspot.com/" title="design reboot"/>
 		<outline text="design syndrome" type="rss" xmlUrl="https://designsyndrome.com/blogs/design-syndrome-blog-posts.atom" htmlUrl="https://designsyndrome.com/blogs/design-syndrome-blog-posts" title="design syndrome"/>
 		<outline text="The Desolation of Blog" type="rss" xmlUrl="https://lapcatsoftware.com/articles/atom.xml" htmlUrl="https://lapcatsoftware.com/articles/index.html" title="The Desolation of Blog"/>
@@ -183,6 +187,7 @@
 		<outline text="Matt Bucher" type="rss" xmlUrl="https://www.mattbucher.com/feed/" htmlUrl="https://www.mattbucher.com/" title="Matt Bucher"/>
 		<outline text="maya.land" type="rss" xmlUrl="https://maya.land/feed.xml" htmlUrl="https://maya.land/" title="maya.land"/>
 		<outline text="Meme Agora" type="rss" xmlUrl="https://nealford.com/feed" htmlUrl="https://nealford.com/" title="Meme Agora"/>
+		<outline text="Merlin Mann" type="rss" xmlUrl="https://merlin.ghost.io/rss/" htmlUrl="https://merlin.ghost.io/" title="Merlin Mann"/>
 		<outline text="Meta Stack Exchange" type="rss" xmlUrl="https://meta.stackexchange.com/feeds/tag/company-update" htmlUrl="https://meta.stackexchange.com/questions/tagged?tagnames=company-update&amp;sort=active" title="Meta Stack Exchange"/>
 		<outline text="Michael Cisco" type="rss" xmlUrl="https://bsky.app/profile/did:plc:ahxvvsemrz6kdciexqmw4g5r/rss" htmlUrl="https://bsky.app/profile/michaelcisco.bsky.social" title="Michael Cisco"/>
 		<outline text="Mighty Vision" type="rss" xmlUrl="https://mightyvision.blogspot.com/feeds/posts/default" htmlUrl="https://mightyvision.blogspot.com/" title="Mighty Vision"/>
@@ -258,6 +263,7 @@
 		<outline text="Shirt Pocket Watch" type="rss" xmlUrl="https://www.shirt-pocket.com/blog/feed" htmlUrl="https://www.shirt-pocket.com/blog/" title="Shirt Pocket Watch"/>
 		<outline text="Sirlin.Net" type="rss" xmlUrl="https://www.sirlin.net/posts?format=rss" htmlUrl="https://www.sirlin.net/" title="Sirlin.Net"/>
 		<outline text="Sketches and Things" type="rss" xmlUrl="https://dlanham.tumblr.com/rss" htmlUrl="https://dlanham.tumblr.com/" title="Sketches and Things"/>
+		<outline text="skullfungus" type="rss" xmlUrl="https://bsky.app/profile/did:plc:dl42bhjvg4txbva5qjjqurdi/rss" htmlUrl="https://bsky.app/profile/skullfungus.bsky.social" title="skullfungus"/>
 		<outline text="The Slowest Thread" type="rss" xmlUrl="https://theslowestthread.substack.com/feed" htmlUrl="https://theslowestthread.substack.com/" title="The Slowest Thread"/>
 		<outline text="Soft Skull Press" type="rss" xmlUrl="https://softskull.com/feed/" htmlUrl="https://softskull.com/" title="Soft Skull Press"/>
 		<outline text="some cat blog" type="rss" xmlUrl="https://actuallysomecat.github.io/feed/feed.xml" htmlUrl="https://actuallysomecat.github.io/" title="some cat blog"/>
@@ -297,8 +303,8 @@
 		<outline text="webcomic name" type="rss" xmlUrl="https://webcomicname.com/rss" htmlUrl="https://webcomicname.com/" title="webcomic name"/>
 		<outline text="What’s Up, Fraidycat?" type="rss" xmlUrl="https://fraidyc.at/blog/feed.xml" htmlUrl="https://fraidyc.at/blog/" title="What’s Up, Fraidycat?"/>
 		<outline text="Whisk(e)y Tit" type="rss" xmlUrl="https://whiskeytit.com/feed/" htmlUrl="https://whiskeytit.com/" title="Whisk(e)y Tit"/>
-		<outline text="Wizard Thief Fighter" type="rss" xmlUrl="https://wizardthieffighter.substack.com/feed" htmlUrl="https://wizardthieffighter.substack.com/" title="Wizard Thief Fighter"/>
 		<outline text="Wizard Thief Fighter" type="rss" xmlUrl="https://wizardthieffighter.blogspot.com/feeds/posts/default" htmlUrl="https://wizardthieffighter.blogspot.com/" title="Wizard Thief Fighter"/>
+		<outline text="Wizard Thief Fighter" type="rss" xmlUrl="https://wizardthieffighter.substack.com/feed" htmlUrl="https://wizardthieffighter.substack.com/" title="Wizard Thief Fighter"/>
 		<outline text="worm-in-a-rock god" type="rss" xmlUrl="https://wiarg.pseudonymjones.com/feed/" htmlUrl="https://wiarg.pseudonymjones.com/" title="worm-in-a-rock god"/>
 		<outline text="Wormwood Studios" type="rss" xmlUrl="https://www.wormwoodstudios.com/blog/index.php/feed" htmlUrl="https://www.wormwoodstudios.com/blog" title="Wormwood Studios"/>
 		<outline text="XXYXXY" type="rss" xmlUrl="https://xxyxxy.com/xxyxxy.xml" htmlUrl="https://xxyxxy.com/" title="XXYXXY"/>

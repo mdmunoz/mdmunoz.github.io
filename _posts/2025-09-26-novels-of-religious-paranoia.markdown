@@ -48,6 +48,7 @@ Then you suffer*
 - D. Harlan Wilson, *Usurper*
 - Danger Slater, *I Will Rot Without You*
 - David Ohle, *Motorman*
+- Denis Johnson, *Resuscitation of a Hanged Man*
 - Dennis Cooper, *The Marbled Swarm*
 - Derek McCormack, *Castle Faggot*
 - Donna Tartt, *The Secret History*
@@ -132,7 +133,7 @@ Then you suffer*
 - Richard Brautigan, *In Watermelon Sugar*
 - Rita Indiana, *Tentacle*
 - Robert Aickman, *The Model*
-- Robert Shea and Robert Anton Wilson, *Illuminatus!*
+- Robert Shea & Robert Anton Wilson, *Illuminatus!*
 - S.T. Cartledge, *The Orphanarium*
 - Salman Rushdie, *The Satanic Verses*
 - Samuel M. Moss, *The Veldt Institute*
@@ -157,13 +158,13 @@ Then you suffer*
 
 ## Appendix: Graphic Novels
 
-- Alan Moore/Eddie Campbell, *From Hell*
-- Alejandro Jodorowsky/Jean Giraud, *The Incal*
+- Alan Moore / Eddie Campbell, *From Hell*
+- Alejandro Jodorowsky / Jean Giraud, *The Incal*
 - Charles Burns, *Last Look*
 - Frederik Peeters, *Pachyderme*
 - George Wylesol, *2120*
 - Hans Rickheit, *The Squirrel Machine*
-- Jim Henson and Jerry Juhl/Ramón K. Pérez, *Tale of Sand*
+- Jim Henson & Jerry Juhl / Ramón K. Pérez, *Tale of Sand*
 - Junji Ito, *Uzumaki*
 - Kevin Mutch, *The Rough Pearl*
 - Linnea Sterte, *Stages of Rot*
