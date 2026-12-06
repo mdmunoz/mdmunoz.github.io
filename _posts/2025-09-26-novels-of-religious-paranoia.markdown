@@ -91,6 +91,7 @@ Then you suffer*
 - Joris-Karl Huysmans, *Là-bas*
 - José Donoso, *The Obscene Bird of Night*
 - Joyce Gary, *The Horse’s Mouth*
+- Juan Goytisolo, *Exiled from Almost Everywhere*
 - Kem Nunn, *Unassigned Territory*
 - Kevin L. Donihe, *House of Houses*
 - Kirk Jones, *Die Empty*
