@@ -164,10 +164,20 @@ Then you suffer*
 - Charles Burns, *Last Look*
 - Frederik Peeters, *Pachyderme*
 - George Wylesol, *2120*
+- Gou Tanabe, *The Dunwich Horror*
 - Hans Rickheit, *The Squirrel Machine*
 - Jim Henson & Jerry Juhl / Ramón K. Pérez, *Tale of Sand*
 - Junji Ito, *Uzumaki*
 - Kevin Mutch, *The Rough Pearl*
 - Linnea Sterte, *Stages of Rot*
+
+## Appendix: Gamebooks
+
+- Brad Hock / Maggie Olson, *Big Sally Lake Emulator*
+- Brian Evenson / Justin Sirois, *The Dark Glinting with Metal*
+- Luke Gearing / Micah Anderson, *The Isle*
+- Patrick Stuart / Dirk Detweiler Leichty, *Silent Titans*
+- Plastiboo / Marco Cirillo Pedri, *Vermis I*
+- Yochai Gal / Ezra Rose, *Beyond the Pale*
 
 *Cf. [films](/films-of-religious-paranoia.html)*

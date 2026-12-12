@@ -72,6 +72,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), hereâ
 
 ## Appendix: Video Games
 
+- *9: The Last Resort*
 - *Chants of Sennaar*
 - *Disco Elysium*
 - *The Excavation of Hobâ€™s Barrow*
