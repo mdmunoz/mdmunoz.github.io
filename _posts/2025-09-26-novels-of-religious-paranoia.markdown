@@ -128,6 +128,7 @@ Then you suffer*
 - Paul Auster, *City of Glass*
 - Paul Curran, *Left Hand*
 - Philip K. Dick, *The Transmigration of Timothy Archer*
+- Philip Roth, *The Breast*
 - Ralph Ellison, *Invisible Man*
 - Raymond Roussel, *Impressions of Africa*
 - Reza Negarestani, *Cyclonopedia: Complicity with Anonymous Materials*
@@ -157,6 +158,15 @@ Then you suffer*
 - William S. Burroughs, *Naked Lunch*
 - Zebulon House, *The Psychic Surgeon Assists*
 
+## Appendix: Gamebooks
+
+- Brad Hock / Maggie Olson, *Big Sally Lake Emulator*
+- Brian Evenson / Justin Sirois, *The Dark Glinting with Metal*
+- Luke Gearing / Micah Anderson, *The Isle*
+- Patrick Stuart / Dirk Detweiler Leichty, *Silent Titans*
+- Plastiboo / Marco Cirillo Pedri, *Vermis I*
+- Yochai Gal / Ezra Rose, *Beyond the Pale*
+
 ## Appendix: Graphic Novels
 
 - Alan Moore / Eddie Campbell, *From Hell*
@@ -171,13 +181,13 @@ Then you suffer*
 - Kevin Mutch, *The Rough Pearl*
 - Linnea Sterte, *Stages of Rot*
 
-## Appendix: Gamebooks
+## Appendix: Plays
 
-- Brad Hock / Maggie Olson, *Big Sally Lake Emulator*
-- Brian Evenson / Justin Sirois, *The Dark Glinting with Metal*
-- Luke Gearing / Micah Anderson, *The Isle*
-- Patrick Stuart / Dirk Detweiler Leichty, *Silent Titans*
-- Plastiboo / Marco Cirillo Pedri, *Vermis I*
-- Yochai Gal / Ezra Rose, *Beyond the Pale*
+- Anya Martin, *Passage to the Dreamtime*
+- Christopher Marlowe, *Doctor Faustus*
+- Christopher Slatsky, *From a People of Strange Language*
+- Kris Saknussemm, *The Humble Assessment*
+- Sarah Kane, *Blasted*
+- Thomas Lovell Beddoes, *Death’s Jest Book*
 
 *Cf. [films](/films-of-religious-paranoia.html)*
