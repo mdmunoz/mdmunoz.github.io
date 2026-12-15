@@ -123,6 +123,7 @@ Then you suffer*
 - Nicholson Baker, *House of Holes*
 - Olga Ravn, *The Employees*
 - Otto Julius Bierbaum, *Samalio Pardulus*
+- Orly Castel-Bloom, *Dolly City*
 - Patrick Muñoz, *How the Wizard Came to the Cherrythorpe*
 - Patrick Stuart, *Queen Mab’s Palace*
 - Paul Auster, *City of Glass*
@@ -187,6 +188,7 @@ Then you suffer*
 - Christopher Marlowe, *Doctor Faustus*
 - Christopher Slatsky, *From a People of Strange Language*
 - Kris Saknussemm, *The Humble Assessment*
+- Peter Shaffer, *Equus*
 - Sarah Kane, *Blasted*
 - Thomas Lovell Beddoes, *Death’s Jest Book*
 
