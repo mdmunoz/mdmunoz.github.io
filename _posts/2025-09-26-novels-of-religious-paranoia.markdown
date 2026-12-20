@@ -97,6 +97,7 @@ Then you suffer*
 - Kirk Jones, *Die Empty*
 - Kōbō Abe, *Secret Rendezvous*
 - Kurt Vonnegut, *Cat’s Cradle*
+- Kwan-Ann Tan, *The Waiter*
 - Laurie Calhoun, *You Can Leave*
 - Leonard Wolf, *The False Messiah*
 - Leonora Carrington, *The Hearing Trumpet*

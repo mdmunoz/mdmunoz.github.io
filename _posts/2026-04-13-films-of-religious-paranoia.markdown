@@ -57,6 +57,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), hereâ
 - Robert Eggers, *The Lighthouse*
 - Robert Schwentke, *Seneca â€“ On the Creation of Earthquakes*
 - Robin Hardy, *The Wicker Man*
+- Roy Andersson, *Songs from the Second Floor*
 - Satoshi Kon, *Perfect Blue*
 - Shinya Tsukamoto, *Tetsuo: The Iron Man*
 - Shozin Fukui, *964 Pinocchio*
