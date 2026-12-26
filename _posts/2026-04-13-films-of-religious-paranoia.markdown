@@ -16,6 +16,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), hereâ
 - Ari Aster, *Beau Is Afraid*
 - Avery Crounse, *Eyes of Fire*
 - Boots Riley, *Sorry to Bother You*
+- Cameron Crowe, *Vanilla Sky*
 - Charlie Kaufman, *Synecdoche, New York*
 - Christopher Nolan, *Inception*
 - Claire Denis, *High Life*
