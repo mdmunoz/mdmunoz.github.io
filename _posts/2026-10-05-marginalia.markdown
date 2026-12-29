@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Marginalia to Phenomenology of Perception"
+title:  "Marginalia to <em>Phenomenology of Perception</em>"
 date:   2026-10-05 00:00:00 -0700
 ---
 
