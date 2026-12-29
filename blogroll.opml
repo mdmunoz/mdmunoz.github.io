@@ -104,8 +104,8 @@
 		<outline text="DEADITE PRESS" type="rss" xmlUrl="https://deaditepress.com/feed/" htmlUrl="https://deaditepress.com/" title="DEADITE PRESS"/>
 		<outline text="DELIA" type="rss" xmlUrl="https://delia.thecomicseries.com/rss/" htmlUrl="https://delia.thecomicseries.com/" title="DELIA"/>
 		<outline text="Delvers" type="rss" xmlUrl="https://delvers.thecomicseries.com/rss/" htmlUrl="https://delvers.thecomicseries.com/" title="Delvers"/>
-		<outline text="DEONTOLOGISTICS" type="rss" xmlUrl="https://deontologistics.co/feed/" htmlUrl="https://deontologistics.co/" title="DEONTOLOGISTICS"/>
 		<outline text="Deontologistics" type="rss" xmlUrl="https://deontologistics.substack.com/feed" htmlUrl="https://deontologistics.substack.com/" title="Deontologistics"/>
+		<outline text="DEONTOLOGISTICS" type="rss" xmlUrl="https://deontologistics.co/feed/" htmlUrl="https://deontologistics.co/" title="DEONTOLOGISTICS"/>
 		<outline text="Derek Beaulieu" type="rss" xmlUrl="https://bsky.app/profile/did:plc:6mig35sbqyhdu5mzexsbpphb/rss" htmlUrl="https://bsky.app/profile/derekbeaulieu.bsky.social" title="Derek Beaulieu"/>
 		<outline text="derek beaulieu’s blog" type="rss" xmlUrl="https://derekbeaulieu.ca/feed/" htmlUrl="https://derekbeaulieu.ca/" title="derek beaulieu’s blog"/>
 		<outline text="Derek Yu" type="rss" xmlUrl="https://bsky.app/profile/did:plc:goq35bd63souyi7zert3yzw7/rss" htmlUrl="https://bsky.app/profile/mossmouth.bsky.social" title="Derek Yu"/>
@@ -152,6 +152,7 @@
 		<outline text="Golden Hill Software" type="rss" xmlUrl="https://www.goldenhillsoftware.com/feed/" htmlUrl="https://www.goldenhillsoftware.com/" title="Golden Hill Software"/>
 		<outline text="GraferaZone" type="rss" xmlUrl="https://grafera.zone/feed.xml" htmlUrl="https://grafera.zone/" title="GraferaZone"/>
 		<outline text="gravyfromthegazebo" type="rss" xmlUrl="https://gravyfromthegazebo.blog/feed/" htmlUrl="https://gravyfromthegazebo.blog/" title="gravyfromthegazebo"/>
+		<outline text="Green Ginger" type="rss" xmlUrl="https://bsky.app/profile/did:plc:zr2df2ro3nw6bvzqizwzqa2k/rss" htmlUrl="https://bsky.app/profile/greenginger.bsky.social" title="Green Ginger"/>
 		<outline text="Grey Faction" type="rss" xmlUrl="https://greyfaction.org/feed/" htmlUrl="https://greyfaction.org/" title="Grey Faction"/>
 		<outline text="grimoire de laboratoire" type="rss" xmlUrl="https://fleshwizard.tumblr.com/rss" htmlUrl="https://fleshwizard.tumblr.com/" title="grimoire de laboratoire"/>
 		<outline text="Grindhouse Press" type="rss" xmlUrl="https://grindhousepress.com/feed/" htmlUrl="https://grindhousepress.com/" title="Grindhouse Press"/>
@@ -208,8 +209,8 @@
 		<outline text="Laura Kerr" type="rss" xmlUrl="https://bsky.app/profile/did:plc:vygnolwwevetr5ucgoeo2w22/rss" htmlUrl="https://bsky.app/profile/sedserio.com" title="Laura Kerr"/>
 		<outline text="Lawn Gnomes in Space" type="rss" xmlUrl="https://lawngnomesinspace.blogspot.com/feeds/posts/default" htmlUrl="https://lawngnomesinspace.blogspot.com/" title="Lawn Gnomes in Space"/>
 		<outline text="Let’s Play Archive News" type="rss" xmlUrl="https://lparchive.org/newsrss" htmlUrl="https://lparchive.org/" title="Let’s Play Archive News"/>
-		<outline text="Lia Pas" type="rss" xmlUrl="https://liapas.com/feed/" htmlUrl="https://liapas.com/" title="Lia Pas"/>
 		<outline text="Lia Pas" type="rss" xmlUrl="https://vis.social/@lia_pas.rss" htmlUrl="https://vis.social/@lia_pas" title="Lia Pas"/>
+		<outline text="Lia Pas" type="rss" xmlUrl="https://liapas.com/feed/" htmlUrl="https://liapas.com/" title="Lia Pas"/>
 		<outline text="LibriVox" type="rss" xmlUrl="https://librivox.org/category/blog/feed/" htmlUrl="https://librivox.org/" title="LibriVox"/>
 		<outline text="Linnea Sterte" type="rss" xmlUrl="https://turndecassette2.tumblr.com/rss" htmlUrl="https://turndecassette2.tumblr.com/" title="Linnea Sterte"/>
 		<outline text="𝖑𝖎𝖙𝖙𝖑𝖊𝖇𝖎𝖙𝖘𝖕𝖆𝖈𝖊" type="rss" xmlUrl="https://mas.to/@littlebitspace.rss" htmlUrl="https://mas.to/@littlebitspace" title="𝖑𝖎𝖙𝖙𝖑𝖊𝖇𝖎𝖙𝖘𝖕𝖆𝖈𝖊"/>
@@ -267,6 +268,7 @@
 		<outline text="Nuts and Bolts" type="rss" xmlUrl="https://nutsandboltspublishing.com/feed/" htmlUrl="https://nutsandboltspublishing.com/" title="Nuts and Bolts"/>
 		<outline text="Object-Oriented Philosophy" type="rss" xmlUrl="https://doctorzamalek2.wordpress.com/feed/" htmlUrl="https://doctorzamalek2.wordpress.com/" title="Object-Oriented Philosophy"/>
 		<outline text="Oglaf!" type="rss" xmlUrl="https://www.oglaf.com/feeds/rss/" htmlUrl="https://www.oglaf.com/latest/" title="Oglaf!"/>
+		<outline text="Omniclause" type="rss" xmlUrl="https://bsky.app/profile/did:plc:64yltekwm2uyllxvsk3fb6nb/rss" htmlUrl="https://bsky.app/profile/omniclause.bsky.social" title="Omniclause"/>
 		<outline text="One Big Fluke" type="rss" xmlUrl="https://www.onebigfluke.com/feeds/posts/default" htmlUrl="https://www.onebigfluke.com/" title="One Big Fluke"/>
 		<outline text="One Foot Tsunami" type="rss" xmlUrl="https://onefoottsunami.com/feed/atom/" htmlUrl="https://onefoottsunami.com/" title="One Foot Tsunami"/>
 		<outline text="The Onion Cartoons" type="rss" xmlUrl="https://theonion.com/opinion/cartoons/feed/" htmlUrl="https://theonion.com/opinion/cartoons/" title="The Onion Cartoons"/>
@@ -291,8 +293,8 @@
 		<outline text="Pixel Envy" type="rss" xmlUrl="https://pxlnv.com/feed/json/" htmlUrl="https://pxlnv.com/" title="Pixel Envy"/>
 		<outline text="pjamesstuart" type="rss" xmlUrl="https://pjamesstuart.substack.com/feed" htmlUrl="https://pjamesstuart.substack.com/" title="pjamesstuart"/>
 		<outline text="pketh.org" type="rss" xmlUrl="https://pketh.org/feed.xml" htmlUrl="https://pketh.org/" title="pketh.org"/>
-		<outline text="plastiboo" type="rss" xmlUrl="https://plastiboo.tumblr.com/rss" htmlUrl="https://plastiboo.tumblr.com/" title="plastiboo"/>
 		<outline text="plastiboo" type="rss" xmlUrl="https://qgesqcymfpqykxgkrxiu.supabase.co/functions/v1/serve-feed?id=b1c45880-6adc-4604-bce8-1d2b694157bc" htmlUrl="https://www.instagram.com/plastiboo/" title="plastiboo"/>
+		<outline text="plastiboo" type="rss" xmlUrl="https://plastiboo.tumblr.com/rss" htmlUrl="https://plastiboo.tumblr.com/" title="plastiboo"/>
 		<outline text="Poetic Program, Typographic System" type="rss" xmlUrl="https://rmfrt.substack.com/feed" htmlUrl="https://rmfrt.substack.com/" title="Poetic Program, Typographic System"/>
 		<outline text="pokemon explorerz!!!" type="rss" xmlUrl="https://explorers.thecomicseries.com/rss/" htmlUrl="https://explorers.thecomicseries.com/" title="pokemon explorerz!!!"/>
 		<outline text="Polyducks.co.uk" type="rss" xmlUrl="https://polyducks.co.uk/RSS-feed.xml" htmlUrl="https://www.polyducks.co.uk/" title="Polyducks.co.uk"/>
@@ -312,13 +314,14 @@
 		<outline text="Roque Romero" type="rss" xmlUrl="https://www.roqueromero.com/rss/" htmlUrl="https://www.roqueromero.com/" title="Roque Romero"/>
 		<outline text="RORY BLANK" type="rss" xmlUrl="https://www.kingofblood.com/rss" htmlUrl="https://www.kingofblood.com/" title="RORY BLANK"/>
 		<outline text="rotational" type="rss" xmlUrl="https://rotational.co.uk/index.xml" htmlUrl="https://www.rotational.co.uk/" title="rotational"/>
-		<outline text="Ryan Veeder" type="rss" xmlUrl="https://www.rcveeder.net/blog/feed/" htmlUrl="https://www.rcveeder.net/blog" title="Ryan Veeder"/>
 		<outline text="Ryan Veeder" type="rss" xmlUrl="https://peoplemaking.games/@rcveeder.rss" htmlUrl="https://peoplemaking.games/@rcveeder" title="Ryan Veeder"/>
+		<outline text="Ryan Veeder" type="rss" xmlUrl="https://www.rcveeder.net/blog/feed/" htmlUrl="https://www.rcveeder.net/blog" title="Ryan Veeder"/>
 		<outline text="S.T. CARTLEDGE" type="rss" xmlUrl="https://themanifold.wordpress.com/feed/" htmlUrl="https://themanifold.wordpress.com/" title="S.T. CARTLEDGE"/>
 		<outline text="Sacha Archer" type="rss" xmlUrl="https://bsky.app/profile/did:plc:bkuxz6a42ozahyrmfyzoczzn/rss" htmlUrl="https://bsky.app/profile/sachaarcher.bsky.social" title="Sacha Archer"/>
 		<outline text="SAJAN" type="rss" xmlUrl="https://sajanrai.tumblr.com/rss" htmlUrl="https://sajanrai.tumblr.com/" title="SAJAN"/>
 		<outline text="Sajan Rai" type="rss" xmlUrl="https://qgesqcymfpqykxgkrxiu.supabase.co/functions/v1/serve-feed?id=39b8fd3c-e5fb-4fa9-8e8e-06be55b796c0" htmlUrl="https://www.instagram.com/oh_hai_ku/" title="Sajan Rai"/>
 		<outline text="Saki" type="rss" xmlUrl="https://qgesqcymfpqykxgkrxiu.supabase.co/functions/v1/serve-feed?id=8cc07889-710f-4125-a3f7-c77e6ec57c10" htmlUrl="https://www.instagram.com/saki.the.artist/" title="Saki"/>
+		<outline text="The Sasquatch Diaries" type="rss" xmlUrl="https://sasquatchdiaries.thecomicseries.com/rss/" htmlUrl="https://sasquatchdiaries.thecomicseries.com/" title="The Sasquatch Diaries"/>
 		<outline text="SCHISM" type="rss" xmlUrl="https://schismpress.tumblr.com/rss" htmlUrl="https://schismpress.tumblr.com/" title="SCHISM"/>
 		<outline text="School Library Lady" type="rss" xmlUrl="https://schoollibrarylady.com/feed/" htmlUrl="https://schoollibrarylady.com/" title="School Library Lady"/>
 		<outline text="Scott McCloud" type="rss" xmlUrl="https://www.scottmccloud.com/feed/" htmlUrl="https://www.scottmccloud.com/" title="Scott McCloud"/>
