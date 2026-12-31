@@ -35,6 +35,7 @@ Then you suffer*
 - B.R. Yeager, *Negative Space*
 - Ben Arzate, *Elaine*
 - Blaise Cendrars, *Moravagine*
+- Blake Butler, *300,000,000*
 - Bradley Sands, *Liquid Status*
 - Bruno Schulz, *The Street of Crocodiles*
 - Brian Catling, *Earwig*
