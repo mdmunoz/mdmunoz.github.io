@@ -28,6 +28,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), here�
 - David Lowery, *The Green Knight*
 - David Lynch, *Inland Empire*
 - Denis Villeneuve, *Blade Runner 2049*
+- Gaspar Noé, *Enter the Void*
 - Gen Sekiguchi, *Survive Style 5+*
 - Genki Kawamura, *Exit 8*
 - Guillermo del Toro, *Pan’s Labyrinth*
