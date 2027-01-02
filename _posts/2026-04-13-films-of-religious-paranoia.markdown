@@ -42,6 +42,7 @@ As a follow-up to [the previous post](/novels-of-religious-paranoia.html), here�
 - Jordan Peele, *Nope*
 - Julia Ducournau, *Titane*
 - Kaneto Shindō, *Onibaba*
+- Kazuya Tsurumaki, *FLCL*
 - Lucile Hadžihalilović, *Earwig*
 - Matthew Holness, *Possum*
 - Mamoru Oshii, *Angel’s Egg*

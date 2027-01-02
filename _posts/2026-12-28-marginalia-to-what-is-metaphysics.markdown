@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Marginalia to <em>What is Metaphysics?</em>"
+title:  "Marginalia to “What is Metaphysics?”"
 date:   2026-12-28 00:00:00 -0700
 ---
 
